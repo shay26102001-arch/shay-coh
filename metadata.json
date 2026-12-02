@@ -1,0 +1,6 @@
+{
+  "name": "חלל לבן — תבליט הבית וזרימת הזכרונות",
+  "description": "סימולציה תלת-ממדית של חלל לבן שמתוכו עולה תבליט קירות נמוך בגובה סנטימטר של דירת 4 חדרים עם מרפסת פנימית, ובתוכו זרימה חיה של חומר זכרונות.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
